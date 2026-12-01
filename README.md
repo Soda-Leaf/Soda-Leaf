@@ -10,9 +10,10 @@
 
 ________________________
 
-`Yumeship art by mee ^_^`
+`Hey, "pretty boy" will you come to my room tonight?`
 
-<img width="768" height="583" alt="Screenshot 2026-11-18 at 13-53-49 Online Whiteboard 96733328-0761-9210" src="https://github.com/user-attachments/assets/1e767dd0-239d-4612-ae80-d2e09f3f77b9" />
+<img width="477" height="540" alt="1041246376368483312" src="https://github.com/user-attachments/assets/ac9031a6-e19c-4d61-87d9-81b1badae1b0" />
+
 
 <img width="99" height="56" alt="red-among-us-show-red" src="https://github.com/user-attachments/assets/d07d81f7-eaad-4e53-9580-a2cbbc1bd9d5" /> <img width="99" height="56" alt="among-us-show-red" src="https://github.com/user-attachments/assets/ef607cda-e9ae-4b45-b076-1059dbc8341d" />
 

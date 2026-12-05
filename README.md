@@ -10,7 +10,8 @@
 ________________________
 
 <div align="center">
-  <p></p><img width="498" height="280" alt="mikte" src="https://github.com/user-attachments/assets/c894b216-2b76-469b-bee0-629d1175179c" />
+  <p></p><img width="640" height="360" alt="beastars-pull-over" src="https://github.com/user-attachments/assets/968438d5-4579-4640-a61f-d8ebc88c44b8" />
+
   <div></div>
 <div align="center">
   <p></p><img width="99" height="56" alt="klklklk" src="https://github.com/user-attachments/assets/8c872cf2-d267-48ab-9a6f-8b448ea61959" /> <img width="99" height="56" alt="among-us-show-red" src="https://github.com/user-attachments/assets/0545da0d-0865-40b8-bf7c-ebce21a839b0" />
@@ -21,10 +22,6 @@ ________________________
 
 
 __________________________
-
-<div align="center">  
-  <P></P><img width="498" height="369" alt="flower-flowers" src="https://github.com/user-attachments/assets/0b54992f-d878-4ae0-862d-b9894e76a101" />
-  <div></div>
 
 <div align="center">
   <P></P><img width="459" height="25" alt="divider-lace" src="https://github.com/user-attachments/assets/09d7ebfb-abea-4df9-a44c-441c1c9acf1b"

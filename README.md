@@ -10,8 +10,7 @@
 
 ________________________
 
-<img width="174" height="174" alt="beastars" src="https://github.com/user-attachments/assets/863f33c9-67a7-4029-99f7-3db945a4c897" />
-
+<img width="498" height="280" alt="mikte" src="https://github.com/user-attachments/assets/c894b216-2b76-469b-bee0-629d1175179c" />
 
 
 

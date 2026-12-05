@@ -10,7 +10,7 @@
 
 ________________________
 
-`sona... (ignore the white lines how do you get rid of them *sob)
+`sona... (ignore the white lines how do you get rid of them *sob)`
 
 <img width="2048" height="2048" alt="Untitled150_20261205123237" src="https://github.com/user-attachments/assets/0b4d0d2a-cda9-4643-8bd8-ba6875d1841e" />
 

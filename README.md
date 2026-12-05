@@ -12,7 +12,10 @@ ________________________
 
 <div align="center">
   <p></p><img width="498" height="280" alt="mikte" src="https://github.com/user-attachments/assets/c894b216-2b76-469b-bee0-629d1175179c" />
-<img width="99" height="56" alt="klklklk" src="https://github.com/user-attachments/assets/8c872cf2-d267-48ab-9a6f-8b448ea61959" /> <img width="99" height="56" alt="among-us-show-red" src="https://github.com/user-attachments/assets/0545da0d-0865-40b8-bf7c-ebce21a839b0" />
+  <div></div>
+<div align="center">
+  <p></p><img width="99" height="56" alt="klklklk" src="https://github.com/user-attachments/assets/8c872cf2-d267-48ab-9a6f-8b448ea61959" /> <img width="99" height="56" alt="among-us-show-red" src="https://github.com/user-attachments/assets/0545da0d-0865-40b8-bf7c-ebce21a839b0" />
+  <div></div>
 
 
 

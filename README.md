@@ -10,7 +10,10 @@
 
 ________________________
 
-<img width="498" height="281" alt="lougoshi-legolouis" src="https://github.com/user-attachments/assets/7d054a46-fd10-45b5-8ee3-46a037a49a82" />
+`sona :-3`
+
+<img width="2048" height="2048" alt="Untitled150_20261205123237" src="https://github.com/user-attachments/assets/0b4d0d2a-cda9-4643-8bd8-ba6875d1841e" />
+
 
 
 __________________________
